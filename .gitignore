@@ -1,0 +1,19 @@
+# Backups
+*.bak
+*.old
+*.orig
+*~
+
+# Vim
+*.swp
+*.swo
+
+# VS Code
+.vscode/
+
+# Temporary files
+.cache/
+tmp/
+
+# OS files
+.DS_Store
